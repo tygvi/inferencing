@@ -1,0 +1,9 @@
+# Build artifacts — never commit binaries
+*.o
+hello
+dynarray
+tensor
+hashmap
+
+# macOS junk
+.DS_Store
