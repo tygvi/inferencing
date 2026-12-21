@@ -1,7 +1,5 @@
 # Inference & Performance
 
-**From Python contributor to kernel engineer — without copying anyone's portfolio.**
-
 An 18-week, part-time (12 hours/week) study-and-build plan: learn the machine —
 memory hierarchy, floating point, and the discipline of measurement — then convert
 it into five artifacts that each carry a number.
